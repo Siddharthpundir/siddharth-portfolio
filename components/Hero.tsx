@@ -111,12 +111,25 @@ export default function Hero() {
           </a>
           <a
             href="https://x.com/sidpundirdev"
-            aria-label="X"
+            aria-label="X (Twitter)"
             target="_blank"
             rel="noopener noreferrer"
           >
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <path d="M4 4l16 16M20 4 4 20" />
+            </svg>
+          </a>
+          <a
+            href="https://www.instagram.com/siddharthpundirji/"
+            aria-label="Instagram"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="social-instagram"
+          >
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <circle cx="12" cy="12" r="5" />
+              <circle cx="17.5" cy="6.5" r="1.5" />
             </svg>
           </a>
           <a href="mailto:siddharthpundir.dev@gmail.com" aria-label="Email Siddharth">

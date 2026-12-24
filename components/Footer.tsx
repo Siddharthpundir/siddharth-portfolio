@@ -9,8 +9,11 @@ export default function Footer() {
           <a href="https://github.com/Siddharthpundir" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile">
             GitHub
           </a>
-          <a href="https://linkedin.com/in/siddharthpundir" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
+          <a href="https://www.linkedin.com/in/siddharthpundir" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile">
             LinkedIn
+          </a>
+          <a href="https://www.instagram.com/siddharthpundirji/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Profile">
+            Instagram
           </a>
           <a href="#home" aria-label="Scroll to top">Top ↑</a>
         </div>

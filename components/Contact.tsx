@@ -104,6 +104,12 @@ export default function Contact() {
           )}
         </div>
       </form>
+      <div className="contact-socials" style={{ display: "flex", gap: "1.5rem", flexWrap: "wrap", justifyContent: "center", marginTop: "2rem", paddingTop: "1.5rem", borderTop: "1px solid var(--line)" }}>
+        <a href="https://github.com/Siddharthpundir" target="_blank" rel="noopener noreferrer" style={{ color: "var(--muted)", fontSize: "0.9rem", textDecoration: "none", transition: "color 180ms ease" }}>GitHub</a>
+        <a href="https://www.linkedin.com/in/siddharthpundir" target="_blank" rel="noopener noreferrer" style={{ color: "var(--muted)", fontSize: "0.9rem", textDecoration: "none", transition: "color 180ms ease" }}>LinkedIn</a>
+        <a href="https://x.com/sidpundirdev" target="_blank" rel="noopener noreferrer" style={{ color: "var(--muted)", fontSize: "0.9rem", textDecoration: "none", transition: "color 180ms ease" }}>X (Twitter)</a>
+        <a href="https://www.instagram.com/siddharthpundirji/" target="_blank" rel="noopener noreferrer" style={{ color: "var(--muted)", fontSize: "0.9rem", textDecoration: "none", transition: "color 180ms ease" }}>Instagram</a>
+      </div>
     </section>
   );
 }

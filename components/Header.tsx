@@ -86,6 +86,50 @@ export default function Header() {
             {label}
           </a>
         ))}
+        <a
+          href="https://www.instagram.com/siddharthpundirji/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="nav-instagram"
+          aria-label="Instagram profile (@siddharthpundirji, opens in a new tab)"
+          onClick={closeNav}
+        >
+          <svg className="nav-instagram-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <defs>
+              <linearGradient
+                id="nav-instagram-gradient"
+                x1="2"
+                y1="22"
+                x2="22"
+                y2="2"
+                gradientUnits="userSpaceOnUse"
+              >
+                <stop offset="0%" stopColor="#f58529" />
+                <stop offset="35%" stopColor="#dd2a7b" />
+                <stop offset="70%" stopColor="#8134af" />
+                <stop offset="100%" stopColor="#515bd4" />
+              </linearGradient>
+            </defs>
+            <rect
+              x="2.5"
+              y="2.5"
+              width="19"
+              height="19"
+              rx="5.5"
+              ry="5.5"
+              stroke="url(#nav-instagram-gradient)"
+            />
+            <circle cx="12" cy="12" r="4.25" stroke="url(#nav-instagram-gradient)" />
+            <circle
+              cx="17.3"
+              cy="6.7"
+              r="1.2"
+              fill="url(#nav-instagram-gradient)"
+              stroke="none"
+            />
+          </svg>
+          <span>Instagram</span>
+        </a>
       </nav>
 
       <div className="header-actions">

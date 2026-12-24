@@ -48,6 +48,7 @@ export default function Home() {
         sameAs: [
           "https://github.com/Siddharthpundir",
           "https://www.linkedin.com/in/siddharthpundir",
+          "https://www.instagram.com/siddharthpundirji/",
         ],
       },
     ],
